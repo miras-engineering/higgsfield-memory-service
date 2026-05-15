@@ -1,0 +1,13 @@
+services:
+  memory-service:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      PORT: 8080
+      DATABASE_PATH: /data/memory.db
+    volumes:
+      - memory_data:/data
+
+volumes:
+  memory_data:

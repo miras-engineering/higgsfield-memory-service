@@ -1,0 +1,9 @@
+node_modules
+dist
+.git
+.idea
+memory.db
+memory.db-shm
+memory.db-wal
+npm-debug.log
+README.local.md
